@@ -1,6 +1,7 @@
-// HomeSpace entry point — the full application shell lives in JSX modules (see src/bootstrap.jsx).
+// HomeSpace — all application code now lives in the `homespace/` monorepo
+// folder (homespace/client). This file is a thin entry shim for the build.
 // @ts-ignore — JS workspace module
-import HomeSpace from "./bootstrap.jsx";
+import HomeSpace from "../homespace/client/src/bootstrap.jsx";
 
 export default function App() {
   return <HomeSpace />;
